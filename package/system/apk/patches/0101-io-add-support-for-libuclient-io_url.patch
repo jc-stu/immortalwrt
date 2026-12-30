@@ -330,7 +330,7 @@ Signed-off-by: Christian Marangi <ansuelsmth@gmail.com>
 +	char *url;
 +	int ret;
 +
-+	location = uclient_get_header(cl, "Location");
++	location = uclient_get_header(cl, "location");
 +	if (!location)
 +		return -EIO;
 +
